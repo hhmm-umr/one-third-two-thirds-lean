@@ -1,0 +1,74 @@
+import Conj1323.MinimalCounterexample
+import Conj1323.CoxeterAndDivisors
+import Conj1323.ChainPlusAntichain
+import Conj1323.WidthThreeBoundary
+import Conj1323.Statement
+
+/-!
+# Axiom & Soundness Audit for `Conj1323`
+
+Every theorem audited below must depend only on Lean's three standard axioms
+`[propext, Classical.choice, Quot.sound]` — with zero `sorryAx` and zero custom axioms.
+-/
+
+#print axioms Conjecture_1_3_to_2_3.statement_iff
+#print axioms Conj1323.hasBalancedPair_of_nontrivial_aut
+#print axioms Conj1323.upstream_of_nontrivial_aut
+#print axioms Conj1323.compProb_of_isModule
+#print axioms Conj1323.hasBalancedPair_of_module
+#print axioms Conj1323.hasBalancedPair_of_width_le_two
+#print axioms Conj1323.upstream_of_width_le_two
+#print axioms Conj1323.hasBalancedPair_of_seriesParallel
+#print axioms Conj1323.hasBalancedPair_of_dense_second_layer
+#print axioms Conj1323.hasBalancedPair_of_dense_penultimate_layer
+#print axioms Conj1323.compProb_ge_inv_choose
+#print axioms Conj1323.hasBalancedPair_of_small_principal_sets
+#print axioms Conj1323.hasBalancedPair_of_semiorder
+#print axioms Conj1323.upstream_of_semiorder
+#print axioms Conj1323.hasBalancedPair_of_goodPair
+#print axioms Conj1323.hasBalancedPair_of_veryGoodPair
+#print axioms Conj1323.hasBalancedPair_of_nestedGoodPair
+#print axioms Conj1323.hasBalancedPair_of_autonomous_one
+#print axioms Conj1323.hasBalancedPair_of_autonomous_two_disjoint
+#print axioms Conj1323.hasBalancedPair_of_autonomous_two_chain
+#print axioms Conj1323.hasBalancedPair_of_one_deletion_autonomous_1_2_middle
+#print axioms Conj1323.hasBalancedPair_of_coverGraph_forest
+#print axioms Conj1323.upstream_of_coverGraph_forest
+#print axioms Conj1323.hasBalancedPair_of_diagramNFree
+#print axioms Conj1323.upstream_of_diagramNFree
+#print axioms Conj1323.isSeriesParallel_iff_orderNFree
+#print axioms Conj1323.hasBalancedPair_of_gridConvex
+#print axioms Conj1323.hasBalancedPair_prod_chains
+#print axioms Conj1323.hasBalancedPair_skewYoungDiagram
+#print axioms Conj1323.hasBalancedPair_shiftedYoungDiagram
+#print axioms Conj1323.compProb_eq_half_of_antiAut_two_fixed
+#print axioms Conj1323.hasHalfBalancedPair_booleanLattice
+#print axioms Conj1323.hasHalfBalancedPair_lowerSet_of_swap
+#print axioms Conj1323.hasHalfBalancedPair_setPartitionLattice
+#print axioms Conj1323.hasHalfBalancedPair_subspaceLattice
+#print axioms Conj1323.compProb_eq_half_of_dimTwo_avoiding_312_231
+#print axioms Conj1323.hasBalancedPair_of_threeThin
+#print axioms Conj1323.upstream_of_threeThin
+#print axioms Conj1323.hasBalancedPair_of_fourThin_min_ge_three
+#print axioms Conj1323.hasBalancedPair_of_heightTwo_min_le_four
+#print axioms Conj1323.hasBalancedPair_of_heightTwo_max_le_four
+#print axioms Conj1323.hasBalancedPair_of_card_le_six
+#print axioms Conj1323.upstream_of_card_le_six
+#print axioms Conj1323.hasBalancedPair_of_card_le_seven
+#print axioms Conj1323.upstream_of_card_le_seven
+#print axioms Conj1323.isIntervalOrder_iff_downSets_linear
+#print axioms Conj1323.hasBalancedPair_of_intervalOrder_seq_tv
+#print axioms Conj1323.hasBalancedPair_of_intervalOrder_semiorderSubset
+#print axioms Conj1323.minimal_counterexample_obstructions
+#print axioms Conj1323.exists_minimal_counterexample_with_obstructions
+#print axioms Conj1323.hasHalfBalancedPair_prod_of_swap_left
+#print axioms Conj1323.hasHalfBalancedPair_prod_self
+#print axioms Conj1323.hasHalfBalancedPair_chainProd_of_eq
+#print axioms Conj1323.hasBalancedPair_divisorLattice_of_two_primes
+#print axioms Conj1323.hasHalfBalancedPair_divisorLattice_of_repeated_exp
+#print axioms Conj1323.hasHalfBalancedPair_weakBruhat
+#print axioms Conj1323.hasBalancedPair_of_chain_union_antichain
+#print axioms Conj1323.upstream_of_chain_union_antichain
+#print axioms Conj1323.hasBalancedPair_of_two_chains_union_point_bottom
+#print axioms Conj1323.hasBalancedPair_of_two_chains_union_point_top
+#print axioms Conj1323.hasBalancedPair_of_two_chains_union_minimal
