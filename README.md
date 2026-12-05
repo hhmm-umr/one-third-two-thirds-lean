@@ -1,5 +1,7 @@
 # One-Third–Two-Thirds Conjecture in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24853000.svg)](https://doi.org/10.5281/zenodo.24853000)
+
 A Lean 4 (`v4.36.0` + Mathlib `v4.36.0`) formalization library for the **1/3–2/3 Conjecture** on linear extensions of finite partially ordered sets (Kislitsyn 1968; Fredman 1976; Linial 1984).
 
 > **Scope & Status.** The general 1/3–2/3 Conjecture (as well as major open subcases such as general width 3, general interval orders, and general height 2) remains open. This repository does **not** claim a proof of the open conjecture; instead, it provides a self-contained, zero-`sorry` Lean 4 library formalizing classical solved families, combinatorial balance engines, symmetry corollaries, several structural extensions, and a bundled minimal-counterexample obstruction theorem.
